@@ -82,23 +82,23 @@ require_once __DIR__ . '/../includes/header.php';
         </div>
 
         <div class="grid-2" style="margin-bottom: 1rem;">
-            <div style="background: rgba(15, 23, 42, 0.5); padding: 1rem; border-radius: var(--radius-sm);">
+            <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 1rem; border-radius: var(--radius);">
                 <div style="font-size: 0.8rem; color: var(--text-muted);">Assigned Flight / Description</div>
                 <div style="font-size: 1.1rem; font-weight: 700; color: var(--primary);">
                     <?= htmlspecialchars($pnr_result['description']) ?>
                 </div>
             </div>
 
-            <div style="background: rgba(15, 23, 42, 0.5); padding: 1rem; border-radius: var(--radius-sm);">
+            <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 1rem; border-radius: var(--radius);">
                 <div style="font-size: 0.8rem; color: var(--text-muted);">Boarding Status</div>
-                <div style="font-size: 1.1rem; font-weight: 700; color: var(--accent-cyan);">
+                <div style="font-size: 1.1rem; font-weight: 700; color: var(--info);">
                     <?= htmlspecialchars($pnr_result['board_status']) ?>
                 </div>
             </div>
         </div>
 
         <?php if ($passenger_details): ?>
-            <div style="background: rgba(59, 130, 246, 0.1); border: 1px solid rgba(59, 130, 246, 0.2); padding: 1rem; border-radius: var(--radius-md); margin-top: 1rem;">
+            <div style="background: #eff6ff; border: 1px solid #bfdbfe; padding: 1rem; border-radius: var(--radius); margin-top: 1rem;">
                 <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--primary); margin-bottom: 0.5rem;">
                     <i class="fa-solid fa-user-check"></i> Passenger Information
                 </h4>
@@ -111,12 +111,12 @@ require_once __DIR__ . '/../includes/header.php';
         <?php endif; ?>
 
         <?php if (!empty($goods_details)): ?>
-            <div style="background: rgba(168, 85, 247, 0.1); border: 1px solid rgba(168, 85, 247, 0.2); padding: 1rem; border-radius: var(--radius-md); margin-top: 1rem;">
-                <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--accent-purple); margin-bottom: 0.5rem;">
+            <div style="background: #f5f3ff; border: 1px solid #ddd6fe; padding: 1rem; border-radius: var(--radius); margin-top: 1rem;">
+                <h4 style="font-size: 0.95rem; font-weight: 700; color: #7c3aed; margin-bottom: 0.5rem;">
                     <i class="fa-solid fa-box-open"></i> Cargo / Goods Information
                 </h4>
                 <?php foreach ($goods_details as $g): ?>
-                    <div style="font-size: 0.9rem; line-height: 1.6; border-bottom: 1px dashed rgba(255,255,255,0.1); padding-bottom: 0.4rem; margin-bottom: 0.4rem;">
+                    <div style="font-size: 0.9rem; line-height: 1.6; border-bottom: 1px dashed #cbd5e1; padding-bottom: 0.4rem; margin-bottom: 0.4rem;">
                         <b>Item:</b> <?= htmlspecialchars($g['item']) ?> | 
                         <b>Route:</b> <?= htmlspecialchars($g['source']) ?> &rarr; <?= htmlspecialchars($g['destination']) ?>
                     </div>

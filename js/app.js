@@ -31,7 +31,7 @@ function addIntermediateStop() {
 
     stopCard.innerHTML = `
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
-            <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--accent-cyan);">
+            <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--primary);">
                 <i class="fa-solid fa-location-dot"></i> Intermediate Stop #${stopCount}
             </h4>
             <button type="button" class="btn btn-danger" style="padding: 0.25rem 0.6rem; font-size: 0.75rem;" onclick="removeIntermediateStop(${stopCount})">

@@ -131,7 +131,7 @@ require_once __DIR__ . '/../includes/header.php';
 
             <div class="form-group">
                 <label class="form-label">* Select Flight ID</label>
-                <select name="flightid" class="form-control" required style="background: rgba(15, 23, 42, 0.9);">
+                <select name="flightid" class="form-control" required>
                     <option value="">-- Choose Flight --</option>
                     <?php while ($f = $flights->fetch_assoc()): ?>
                         <option value="<?= htmlspecialchars($f['flight_id']) ?>">

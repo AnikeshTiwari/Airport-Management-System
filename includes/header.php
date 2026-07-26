@@ -8,13 +8,13 @@ if (!isset($active_nav)) $active_nav = "";
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= htmlspecialchars($page_title) ?> | AIRPORT MANAGEMENT SYSTEM ON DIPLOMA PROJECT</title>
+    <title><?= htmlspecialchars($page_title) ?> | AIRPORT MANAGEMENT SYSTEM</title>
     
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="/airport project diploma/css/style.css">
+    <link rel="stylesheet" href="/airport_system/css/style.css">
 </head>
 <body>
 <div class="app-container">
@@ -26,31 +26,31 @@ if (!isset($active_nav)) $active_nav = "";
             </div>
             <div>
                 <div class="brand-text">AIRPORT MANAGEMENT</div>
-                <div class="brand-subtitle">SYSTEM ON DIPLOMA PROJECT</div>
+                <div class="brand-subtitle">ENTERPRISE SYSTEM</div>
             </div>
         </div>
 
         <ul class="nav-menu">
             <li class="nav-item <?= $active_nav === 'dashboard' ? 'active' : '' ?>">
-                <a href="/airport project diploma/dashboard.php">
+                <a href="/airport_system/dashboard.php">
                     <i class="fa-solid fa-chart-pie"></i>
                     <span>Dashboard</span>
                 </a>
             </li>
             <li class="nav-item <?= $active_nav === 'schedule' ? 'active' : '' ?>">
-                <a href="/airport project diploma/schedule/index.php">
+                <a href="/airport_system/schedule/index.php">
                     <i class="fa-solid fa-calendar-days"></i>
                     <span>Flight Schedule</span>
                 </a>
             </li>
             <li class="nav-item <?= $active_nav === 'live' ? 'active' : '' ?>">
-                <a href="/airport project diploma/live/index.php">
+                <a href="/airport_system/live/index.php">
                     <i class="fa-solid fa-tower-observation"></i>
                     <span>Live Status</span>
                 </a>
             </li>
             <li class="nav-item <?= $active_nav === 'airport' ? 'active' : '' ?>">
-                <a href="/airport project diploma/airport/index.php">
+                <a href="/airport_system/airport/index.php">
                     <i class="fa-solid fa-building-user"></i>
                     <span>Airport Office</span>
                 </a>
@@ -67,7 +67,7 @@ if (!isset($active_nav)) $active_nav = "";
                     <div class="user-role">Administrator</div>
                 </div>
             </div>
-            <a href="/airport project diploma/logout.php" class="logout-btn" title="Logout">
+            <a href="/airport_system/logout.php" class="logout-btn" title="Logout">
                 <i class="fa-solid fa-power-off"></i>
             </a>
         </div>

@@ -1,4 +1,4 @@
-# ✈️ AIRPORT MANAGEMENT SYSTEM ON DIPLOMA PROJECT
+# ✈️ AIRPORT MANAGEMENT SYSTEM
 
 A complete, modern, web-based **Airport Management System** developed in **PHP, MySQL, HTML5, CSS3, and JavaScript**. Built with a premium **Dark Glassmorphic UI Design**, micro-animations, dynamic forms, and comprehensive operational modules.
 
@@ -101,8 +101,8 @@ C:\xampp\php\php.exe setup/seed.php
 Or manually import `setup/database.sql` into phpMyAdmin (http://localhost/phpmyadmin) and run `setup/seed.php`.
 
 ### 3. Launching Application
-1. Place project in your web server root (`htdocs`).
-2. Open browser and visit: **`http://localhost/airport project diploma/`**
+1. Place project in your web server root (`htdocs/airport_system`).
+2. Open browser and visit: **`http://localhost/airport_system/`**
 3. Login credentials:
    - **Username**: `admin`
    - **Password**: `admin123`
@@ -110,4 +110,4 @@ Or manually import `setup/database.sql` into phpMyAdmin (http://localhost/phpmya
 ---
 
 ## 📝 License & Attribution
-Developed as part of a diploma project for Airport Management Systems. Free to use and extend for academic and educational purposes.
+Free to use and extend for academic, personal, and professional software projects.

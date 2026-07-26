@@ -51,7 +51,7 @@ require_once __DIR__ . '/../includes/header.php';
         <h1 class="page-title">Live PNR Status Tracker</h1>
         <p class="page-description">Enter a PNR number to view boarding status, flight assignment, passenger, or cargo details.</p>
     </div>
-    <a href="/airport project diploma/live/index.php" class="btn btn-secondary">
+    <a href="/airport_system/live/index.php" class="btn btn-secondary">
         <i class="fa-solid fa-arrow-left"></i> Back to Live Home
     </a>
 </div>

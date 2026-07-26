@@ -4,5 +4,5 @@ session_start();
 session_unset();
 session_destroy();
 
-header("Location: /airport project diploma/index.php");
+header("Location: /airport_system/index.php");
 exit();

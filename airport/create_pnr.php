@@ -84,10 +84,10 @@ require_once __DIR__ . '/../includes/header.php';
         <p class="page-description">Generate a new PNR record for a flight to enable boarding operations.</p>
     </div>
     <div>
-        <a href="/airport project diploma/airport/boarding.php" class="btn btn-primary" style="margin-right: 0.5rem;">
+        <a href="/airport_system/airport/boarding.php" class="btn btn-primary" style="margin-right: 0.5rem;">
             <i class="fa-solid fa-plane-arrival"></i> Go to Boarding
         </a>
-        <a href="/airport project diploma/airport/index.php" class="btn btn-secondary">
+        <a href="/airport_system/airport/index.php" class="btn btn-secondary">
             <i class="fa-solid fa-arrow-left"></i> Back to Office
         </a>
     </div>

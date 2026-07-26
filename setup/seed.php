@@ -23,7 +23,7 @@ if ($conn->multi_query($sql)) {
 }
 echo "✓ Schema created successfully.\n";
 
-$conn->select_db('airport_diploma');
+$conn->select_db('airport_system');
 
 // 1. Create Default Admin User (username: admin, password: admin123)
 $conn->query("DELETE FROM users WHERE username = 'admin'");

@@ -23,7 +23,7 @@ require_once __DIR__ . '/../includes/header.php';
         </div>
         <h3 class="card-title">New Booking (Generate PNR)</h3>
         <p class="card-desc">Create a new passenger or cargo booking for a flight to generate a valid PNR number for boarding.</p>
-        <a href="/airport project diploma/airport/create_pnr.php" class="btn btn-primary btn-block">
+        <a href="/airport_system/airport/create_pnr.php" class="btn btn-primary btn-block">
             <i class="fa-solid fa-plus-circle"></i> Create Booking & PNR
         </a>
     </div>
@@ -34,7 +34,7 @@ require_once __DIR__ . '/../includes/header.php';
         </div>
         <h3 class="card-title">Passenger Boarding</h3>
         <p class="card-desc">Verify PNR, Flight ID, and Station to complete passenger & cargo boarding for departure.</p>
-        <a href="/airport project diploma/airport/boarding.php" class="btn btn-primary btn-block">
+        <a href="/airport_system/airport/boarding.php" class="btn btn-primary btn-block">
             <i class="fa-solid fa-clipboard-check"></i> Process Boarding
         </a>
     </div>
@@ -47,7 +47,7 @@ require_once __DIR__ . '/../includes/header.php';
         </div>
         <h3 class="card-title">Flight Status Update</h3>
         <p class="card-desc">Update flight status at a station (Arrived at station, Departed from station, Reached Destination).</p>
-        <a href="/airport project diploma/airport/flight_update.php" class="btn btn-secondary btn-block">
+        <a href="/airport_system/airport/flight_update.php" class="btn btn-secondary btn-block">
             <i class="fa-solid fa-tower-cell"></i> Update Flight Movement
         </a>
     </div>
@@ -58,7 +58,7 @@ require_once __DIR__ . '/../includes/header.php';
         </div>
         <h3 class="card-title">Reset Operational Status</h3>
         <p class="card-desc">Reset all flight and passenger statuses back to 'At Source' for a fresh operational cycle.</p>
-        <a href="/airport project diploma/airport/reset.php" class="btn btn-danger btn-block">
+        <a href="/airport_system/airport/reset.php" class="btn btn-danger btn-block">
             <i class="fa-solid fa-rotate-left"></i> System Reset
         </a>
     </div>

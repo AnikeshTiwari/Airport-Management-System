@@ -5,6 +5,6 @@
 </div>
 
 <!-- Custom JS -->
-<script src="/airport project diploma/js/app.js"></script>
+<script src="/airport_system/js/app.js"></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
-# ✈️ Airport Management System (PHP Version)
+# ✈️ Airport Management System
 
-A complete, modern, dark-glassmorphism **Airport Management System** built with **PHP, MySQL, HTML5, CSS3, and JavaScript**. Designed for diploma and university projects.
+A complete, modern, dark-glassmorphism **Airport Management System** built with **PHP, MySQL, HTML5, CSS3, and JavaScript**.
 
 ---
 
@@ -15,15 +15,14 @@ A complete, modern, dark-glassmorphism **Airport Management System** built with 
 
 ## 🚀 Step-by-Step Setup Guide
 
-### 1. Place Project Folder in XAMPP `htdocs` or create a Virtual Alias
+### 1. Place Project Folder in XAMPP `htdocs`
 
 The project is located at:
-`D:\airport project diploma`
+`C:\xampp\htdocs\airport_system`
 
 To run it via XAMPP Apache:
-- **Option A (Copying to htdocs):** Copy the `airport project diploma` folder inside `C:\xampp\htdocs\`.
-- **Option B (Direct Access via Alias):** If Apache is configured or if copied to `htdocs`, access it via browser at:
-  `http://localhost/airport project diploma/`
+- Access it via browser at:
+  `http://localhost/airport_system/`
 
 ---
 
@@ -39,12 +38,12 @@ To run it via XAMPP Apache:
 You can initialize the database automatically by running the seed script via terminal:
 
 ```bash
-C:\xampp\php\php.exe "D:\airport project diploma\setup\seed.php"
+C:\xampp\php\php.exe "setup/seed.php"
 ```
 
 Or manually in phpMyAdmin (http://localhost/phpmyadmin):
-1. Import `D:\airport project diploma\setup\database.sql`.
-2. Run `D:\airport project diploma\setup\seed.php` to populate sample data.
+1. Import `setup/database.sql`.
+2. Run `setup/seed.php` to populate sample data.
 
 ---
 
@@ -79,7 +78,8 @@ Or manually in phpMyAdmin (http://localhost/phpmyadmin):
 
 ### 5. Airport Office Module (`/airport/`)
 - `airport/index.php` — Airport Office Landing Page
-- `airport/boarding.php` — Process passenger & cargo boarding
+- `airport/create_pnr.php` — Create Passenger or Cargo booking (Generate PNR)
+- `airport/boarding.php` — Process passenger & cargo boarding with 1-click Auto-Fill
 - `airport/flight_update.php` — Update station arrival and departure movements
 - `airport/reset.php` — Reset all system operational statuses to 'At Source'
 
@@ -96,7 +96,7 @@ Or manually in phpMyAdmin (http://localhost/phpmyadmin):
 ## 📂 Project Directory Structure
 
 ```
-D:\airport project diploma\
+airport_system/
 ├── index.php                 # Login Page
 ├── dashboard.php             # Main Dashboard
 ├── logout.php                # Logout Session Handler
@@ -117,6 +117,7 @@ D:\airport project diploma\
 │   └── pnr.php               # Live PNR Tracker
 ├── airport/
 │   ├── index.php             # Airport Office Home
+│   ├── create_pnr.php        # Create Booking & Generate PNR
 │   ├── boarding.php          # Passenger Boarding
 │   ├── flight_update.php     # Movement Update
 │   └── reset.php             # System Reset

@@ -95,7 +95,7 @@ require_once __DIR__ . '/../includes/header.php';
         <h1 class="page-title">Flight Status & Movement Update</h1>
         <p class="page-description">Record station arrival or departure events for real-time flight tracking.</p>
     </div>
-    <a href="/airport project diploma/airport/index.php" class="btn btn-secondary">
+    <a href="/airport_system/airport/index.php" class="btn btn-secondary">
         <i class="fa-solid fa-arrow-left"></i> Back to Airport Office
     </a>
 </div>

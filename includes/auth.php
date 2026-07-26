@@ -6,7 +6,7 @@ if (session_status() === PHP_SESSION_NONE) {
 
 function check_auth() {
     if (!isset($_SESSION['user_id'])) {
-        header("Location: /airport project diploma/index.php");
+        header("Location: /airport_system/index.php");
         exit();
     }
 }

@@ -35,7 +35,7 @@ require_once __DIR__ . '/../includes/header.php';
         <h1 class="page-title">Live Flight Tracker</h1>
         <p class="page-description">Search by Flight ID to view real-time flight position and status.</p>
     </div>
-    <a href="/airport project diploma/live/index.php" class="btn btn-secondary">
+    <a href="/airport_system/live/index.php" class="btn btn-secondary">
         <i class="fa-solid fa-arrow-left"></i> Back to Live Home
     </a>
 </div>

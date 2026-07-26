@@ -3,7 +3,7 @@
 $host = 'localhost';
 $user = 'root';
 $pass = '';
-$dbname = 'airport_diploma';
+$dbname = 'airport_system';
 
 $conn = new mysqli($host, $user, $pass, $dbname);
 

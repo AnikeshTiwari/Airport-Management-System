@@ -1,6 +1,6 @@
--- Database setup for Airport Management System (PHP Version)
-CREATE DATABASE IF NOT EXISTS airport_diploma;
-USE airport_diploma;
+-- Database setup for Airport Management System
+CREATE DATABASE IF NOT EXISTS airport_system;
+USE airport_system;
 
 -- 1. Users table (for authentication)
 CREATE TABLE IF NOT EXISTS users (

@@ -3,7 +3,7 @@
 session_start();
 
 if (isset($_SESSION['user_id'])) {
-    header("Location: /airport project diploma/dashboard.php");
+    header("Location: /airport_system/dashboard.php");
     exit();
 }
 
@@ -25,7 +25,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             if (password_verify($password, $user['password_hash'])) {
                 $_SESSION['user_id'] = $user['id'];
                 $_SESSION['username'] = $user['username'];
-                header("Location: /airport project diploma/dashboard.php");
+                header("Location: /airport_system/dashboard.php");
                 exit();
             } else {
                 $error = "Invalid Username or Password";
@@ -43,11 +43,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Airport Management System on Diploma Project | Login</title>
+    <title>Airport Management System | Login</title>
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="/airport project diploma/css/style.css">
+    <link rel="stylesheet" href="/airport_system/css/style.css">
 </head>
 <body class="login-body">
     <div class="login-card">
@@ -56,7 +56,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <i class="fa-solid fa-plane-departure"></i>
             </div>
             <h2>AIRPORT MANAGEMENT SYSTEM</h2>
-            <p>Airport Management System on Diploma Project</p>
+            <p>Enter your credentials to access system</p>
         </div>
 
         <?php if (!empty($error)): ?>

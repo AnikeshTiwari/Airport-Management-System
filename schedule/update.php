@@ -75,8 +75,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 for ($i = 0; $i < $n - 1; $i++) {
                     $legSource = $stations[$i];
                     $legDest = $stations[$i + 1];
-                    $legArr = ($i === 0) ? $departuresList[0] : $arrivals[$i];
                     $legDep = $departuresList[$i];
+                    $legArr = $arrivals[$i + 1];
 
                     $stmtSch->bind_param("sssss", $flightid, $legSource, $legDest, $legArr, $legDep);
                     $stmtSch->execute();

@@ -23,7 +23,7 @@ require_once __DIR__ . '/../includes/header.php';
         </div>
         <h3 class="card-title">Create Schedule</h3>
         <p class="card-desc">Add a new flight with operating days, source/destination, departure/arrival times, and intermediate stops.</p>
-        <a href="/airport_system/schedule/create.php" class="btn btn-primary btn-block">
+        <a href="<?= BASE_URL ?>/schedule/create.php" class="btn btn-primary btn-block">
             <i class="fa-solid fa-plus"></i> Create New Schedule
         </a>
     </div>
@@ -34,7 +34,7 @@ require_once __DIR__ . '/../includes/header.php';
         </div>
         <h3 class="card-title">View Schedule</h3>
         <p class="card-desc">Search flight schedules by Flight ID or filter flights between Source and Destination cities.</p>
-        <a href="/airport_system/schedule/view.php" class="btn btn-secondary btn-block">
+        <a href="<?= BASE_URL ?>/schedule/view.php" class="btn btn-secondary btn-block">
             <i class="fa-solid fa-list-check"></i> View Schedules
         </a>
     </div>
@@ -45,18 +45,18 @@ require_once __DIR__ . '/../includes/header.php';
         </div>
         <h3 class="card-title">Update / Reschedule</h3>
         <p class="card-desc">Modify existing flight timing, operating days, and route schedules.</p>
-        <a href="/airport_system/schedule/update.php" class="btn btn-warning btn-block">
+        <a href="<?= BASE_URL ?>/schedule/update.php" class="btn btn-warning btn-block">
             <i class="fa-solid fa-arrows-rotate"></i> Reschedule Flight
         </a>
     </div>
 
     <div class="glass-card">
-        <div class="card-header-icon purple" style="background: rgba(244, 63, 94, 0.15); color: var(--accent-rose);">
+        <div class="card-header-icon purple" style="background: #fef2f2; color: var(--danger);">
             <i class="fa-solid fa-trash-can"></i>
         </div>
         <h3 class="card-title">Remove Flight</h3>
         <p class="card-desc">Delete a flight schedule from the database permanently.</p>
-        <a href="/airport_system/schedule/delete.php" class="btn btn-danger btn-block">
+        <a href="<?= BASE_URL ?>/schedule/delete.php" class="btn btn-danger btn-block">
             <i class="fa-solid fa-trash"></i> Delete Schedule
         </a>
     </div>

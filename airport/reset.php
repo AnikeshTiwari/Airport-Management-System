@@ -26,7 +26,7 @@ require_once __DIR__ . '/../includes/header.php';
         <h1 class="page-title">Reset Operational Status</h1>
         <p class="page-description">Reset all flight movements and passenger boarding statuses for a new operational cycle.</p>
     </div>
-    <a href="/airport_system/airport/index.php" class="btn btn-secondary">
+    <a href="<?= BASE_URL ?>/airport/index.php" class="btn btn-secondary">
         <i class="fa-solid fa-arrow-left"></i> Back to Airport Office
     </a>
 </div>

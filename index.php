@@ -1,13 +1,15 @@
 <?php
 // index.php - Login Page
-session_start();
+require_once __DIR__ . '/includes/db.php';
 
-if (isset($_SESSION['user_id'])) {
-    header("Location: /airport_system/dashboard.php");
-    exit();
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
 }
 
-require_once __DIR__ . '/includes/db.php';
+if (isset($_SESSION['user_id'])) {
+    header("Location: " . BASE_URL . "/dashboard.php");
+    exit();
+}
 
 $error = "";
 
@@ -25,7 +27,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             if (password_verify($password, $user['password_hash'])) {
                 $_SESSION['user_id'] = $user['id'];
                 $_SESSION['username'] = $user['username'];
-                header("Location: /airport_system/dashboard.php");
+                header("Location: " . BASE_URL . "/dashboard.php");
                 exit();
             } else {
                 $error = "Invalid Username or Password";
@@ -47,7 +49,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="/airport_system/css/style.css">
+    <link rel="stylesheet" href="<?= BASE_URL ?>/css/style.css">
 </head>
 <body class="login-body">
     <div class="login-card">

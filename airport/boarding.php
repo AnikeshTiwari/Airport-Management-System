@@ -80,10 +80,10 @@ require_once __DIR__ . '/../includes/header.php';
         <p class="page-description">Verify passenger PNR, Flight ID, and Boarding Station to mark status as 'On Board'.</p>
     </div>
     <div>
-        <a href="/airport_system/airport/create_pnr.php" class="btn btn-primary" style="margin-right: 0.5rem;">
+        <a href="<?= BASE_URL ?>/airport/create_pnr.php" class="btn btn-primary" style="margin-right: 0.5rem;">
             <i class="fa-solid fa-plus-circle"></i> Create New Booking (Generate PNR)
         </a>
-        <a href="/airport_system/airport/index.php" class="btn btn-secondary">
+        <a href="<?= BASE_URL ?>/airport/index.php" class="btn btn-secondary">
             <i class="fa-solid fa-arrow-left"></i> Back to Office
         </a>
     </div>
@@ -133,7 +133,7 @@ require_once __DIR__ . '/../includes/header.php';
             <h3 class="card-title" style="margin-bottom: 4px;">Registered PNR Directory for Boarding</h3>
             <p style="font-size: 0.85rem; color: var(--text-muted);">Select any active PNR to auto-fill the boarding verification form above.</p>
         </div>
-        <a href="/airport_system/airport/create_pnr.php" class="btn btn-secondary" style="font-size: 0.8rem; padding: 0.4rem 0.8rem;">
+        <a href="<?= BASE_URL ?>/airport/create_pnr.php" class="btn btn-secondary" style="font-size: 0.8rem; padding: 0.4rem 0.8rem;">
             <i class="fa-solid fa-plus"></i> Add New PNR
         </a>
     </div>

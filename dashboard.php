@@ -29,7 +29,7 @@ require_once __DIR__ . '/includes/header.php';
 <!-- Stat Cards Grid -->
 <div class="grid-3" style="margin-bottom: 2rem;">
     <div class="glass-card stat-card">
-        <div class="stat-icon" style="background: rgba(59, 130, 246, 0.15); color: var(--primary);">
+        <div class="stat-icon" style="background: #eff6ff; color: var(--primary);">
             <i class="fa-solid fa-plane"></i>
         </div>
         <div>
@@ -39,7 +39,7 @@ require_once __DIR__ . '/includes/header.php';
     </div>
 
     <div class="glass-card stat-card">
-        <div class="stat-icon" style="background: rgba(16, 185, 129, 0.15); color: var(--accent-emerald);">
+        <div class="stat-icon" style="background: #f0fdf4; color: var(--success);">
             <i class="fa-solid fa-users"></i>
         </div>
         <div>
@@ -49,7 +49,7 @@ require_once __DIR__ . '/includes/header.php';
     </div>
 
     <div class="glass-card stat-card">
-        <div class="stat-icon" style="background: rgba(168, 85, 247, 0.15); color: var(--accent-purple);">
+        <div class="stat-icon" style="background: #f5f3ff; color: #7c3aed;">
             <i class="fa-solid fa-clock"></i>
         </div>
         <div>
@@ -60,7 +60,7 @@ require_once __DIR__ . '/includes/header.php';
 </div>
 
 <!-- Main Module Cards Grid -->
-<h2 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1.25rem;">System Modules</h2>
+<h2 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 1rem;">System Modules</h2>
 <div class="grid-3" style="margin-bottom: 2.5rem;">
     <div class="glass-card">
         <div class="card-header-icon blue">
@@ -68,7 +68,7 @@ require_once __DIR__ . '/includes/header.php';
         </div>
         <h3 class="card-title">Flight Schedule</h3>
         <p class="card-desc">Create, view, update, and manage flight schedules and operating days across cities.</p>
-        <a href="/airport_system/schedule/index.php" class="btn btn-primary btn-block">
+        <a href="<?= BASE_URL ?>/schedule/index.php" class="btn btn-primary btn-block">
             <i class="fa-solid fa-arrow-right"></i> Open Schedule Module
         </a>
     </div>
@@ -79,7 +79,7 @@ require_once __DIR__ . '/includes/header.php';
         </div>
         <h3 class="card-title">Live Status</h3>
         <p class="card-desc">Real-time status tracking for flights, passenger boarding status, and cargo goods.</p>
-        <a href="/airport_system/live/index.php" class="btn btn-primary btn-block">
+        <a href="<?= BASE_URL ?>/live/index.php" class="btn btn-primary btn-block">
             <i class="fa-solid fa-arrow-right"></i> Open Live Status
         </a>
     </div>
@@ -90,7 +90,7 @@ require_once __DIR__ . '/includes/header.php';
         </div>
         <h3 class="card-title">Airport Office</h3>
         <p class="card-desc">Passenger boarding operations, station arrival/departure status updates, and system reset.</p>
-        <a href="/airport_system/airport/index.php" class="btn btn-primary btn-block">
+        <a href="<?= BASE_URL ?>/airport/index.php" class="btn btn-primary btn-block">
             <i class="fa-solid fa-arrow-right"></i> Open Airport Office
         </a>
     </div>
@@ -100,7 +100,7 @@ require_once __DIR__ . '/includes/header.php';
 <div class="glass-card">
     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
         <h3 class="card-title" style="margin-bottom: 0;">Live Flight Activity Snapshot</h3>
-        <a href="/airport_system/live/flight.php" class="btn btn-secondary" style="padding: 0.4rem 0.85rem; font-size: 0.8rem;">
+        <a href="<?= BASE_URL ?>/live/flight.php" class="btn btn-secondary" style="padding: 0.4rem 0.85rem; font-size: 0.8rem;">
             View All Live Status
         </a>
     </div>

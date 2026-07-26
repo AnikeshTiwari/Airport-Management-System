@@ -41,7 +41,7 @@ require_once __DIR__ . '/../includes/header.php';
         <h1 class="page-title">Flight Schedule Explorer</h1>
         <p class="page-description">Search and filter active flight routes, intermediate stops, and operating days.</p>
     </div>
-    <a href="/airport_system/schedule/index.php" class="btn btn-secondary">
+    <a href="<?= BASE_URL ?>/schedule/index.php" class="btn btn-secondary">
         <i class="fa-solid fa-arrow-left"></i> Back to Schedule Home
     </a>
 </div>
@@ -74,7 +74,7 @@ require_once __DIR__ . '/../includes/header.php';
 <div class="glass-card">
     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
         <h3 class="card-title" style="margin-bottom: 0;">Schedule Results</h3>
-        <a href="/airport_system/schedule/view.php" class="btn btn-secondary" style="font-size: 0.8rem; padding: 0.4rem 0.8rem;">
+        <a href="<?= BASE_URL ?>/schedule/view.php" class="btn btn-secondary" style="font-size: 0.8rem; padding: 0.4rem 0.8rem;">
             Reset Filters
         </a>
     </div>

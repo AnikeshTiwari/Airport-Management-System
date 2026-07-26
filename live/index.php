@@ -23,7 +23,7 @@ require_once __DIR__ . '/../includes/header.php';
         </div>
         <h3 class="card-title">Live Flight Status</h3>
         <p class="card-desc">Check real-time location and flight status (At Source, Departed, Arrived, Reached Destination).</p>
-        <a href="/airport_system/live/flight.php" class="btn btn-primary btn-block">
+        <a href="<?= BASE_URL ?>/live/flight.php" class="btn btn-primary btn-block">
             <i class="fa-solid fa-plane-circle-check"></i> Check Flight Status
         </a>
     </div>
@@ -34,7 +34,7 @@ require_once __DIR__ . '/../includes/header.php';
         </div>
         <h3 class="card-title">Live Passenger & Cargo Status</h3>
         <p class="card-desc">Search by PNR number to check passenger boarding status or cargo package status.</p>
-        <a href="/airport_system/live/pnr.php" class="btn btn-primary btn-block">
+        <a href="<?= BASE_URL ?>/live/pnr.php" class="btn btn-primary btn-block">
             <i class="fa-solid fa-passport"></i> Check PNR Status
         </a>
     </div>

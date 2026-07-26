@@ -98,7 +98,7 @@ require_once __DIR__ . '/../includes/header.php';
         <h1 class="page-title">Create Flight Schedule</h1>
         <p class="page-description">Add a new flight route, departure/arrival timings, and intermediate station legs.</p>
     </div>
-    <a href="/airport_system/schedule/index.php" class="btn btn-secondary">
+    <a href="<?= BASE_URL ?>/schedule/index.php" class="btn btn-secondary">
         <i class="fa-solid fa-arrow-left"></i> Back to Schedule Home
     </a>
 </div>

@@ -1,5 +1,6 @@
 <?php
 // includes/header.php - Shared Navigation Sidebar and Header
+require_once __DIR__ . '/db.php';
 if (!isset($page_title)) $page_title = "Airport Management System";
 if (!isset($active_nav)) $active_nav = "";
 ?>
@@ -14,7 +15,7 @@ if (!isset($active_nav)) $active_nav = "";
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="/airport_system/css/style.css">
+    <link rel="stylesheet" href="<?= BASE_URL ?>/css/style.css">
 </head>
 <body>
 <div class="app-container">
@@ -32,25 +33,25 @@ if (!isset($active_nav)) $active_nav = "";
 
         <ul class="nav-menu">
             <li class="nav-item <?= $active_nav === 'dashboard' ? 'active' : '' ?>">
-                <a href="/airport_system/dashboard.php">
+                <a href="<?= BASE_URL ?>/dashboard.php">
                     <i class="fa-solid fa-chart-pie"></i>
                     <span>Dashboard</span>
                 </a>
             </li>
             <li class="nav-item <?= $active_nav === 'schedule' ? 'active' : '' ?>">
-                <a href="/airport_system/schedule/index.php">
+                <a href="<?= BASE_URL ?>/schedule/index.php">
                     <i class="fa-solid fa-calendar-days"></i>
                     <span>Flight Schedule</span>
                 </a>
             </li>
             <li class="nav-item <?= $active_nav === 'live' ? 'active' : '' ?>">
-                <a href="/airport_system/live/index.php">
+                <a href="<?= BASE_URL ?>/live/index.php">
                     <i class="fa-solid fa-tower-observation"></i>
                     <span>Live Status</span>
                 </a>
             </li>
             <li class="nav-item <?= $active_nav === 'airport' ? 'active' : '' ?>">
-                <a href="/airport_system/airport/index.php">
+                <a href="<?= BASE_URL ?>/airport/index.php">
                     <i class="fa-solid fa-building-user"></i>
                     <span>Airport Office</span>
                 </a>
@@ -67,7 +68,7 @@ if (!isset($active_nav)) $active_nav = "";
                     <div class="user-role">Administrator</div>
                 </div>
             </div>
-            <a href="/airport_system/logout.php" class="logout-btn" title="Logout">
+            <a href="<?= BASE_URL ?>/logout.php" class="logout-btn" title="Logout">
                 <i class="fa-solid fa-power-off"></i>
             </a>
         </div>

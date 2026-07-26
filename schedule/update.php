@@ -102,7 +102,7 @@ require_once __DIR__ . '/../includes/header.php';
         <h1 class="page-title">Reschedule Flight</h1>
         <p class="page-description">Update timing, cities, and operating days for an existing flight.</p>
     </div>
-    <a href="/airport_system/schedule/index.php" class="btn btn-secondary">
+    <a href="<?= BASE_URL ?>/schedule/index.php" class="btn btn-secondary">
         <i class="fa-solid fa-arrow-left"></i> Back to Schedule Home
     </a>
 </div>
